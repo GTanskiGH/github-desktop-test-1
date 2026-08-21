@@ -25,4 +25,9 @@ If I had a whole day off, I feel like it would not be a very eventful one. Altho
 
 ---
 # Something That I Want to Learn 
-This year, I would like to learn more about programming and design. The former I feel is already accounted for, since I have stated before that I am participating in the Software Engineering program at the Medina County Career Center. However, I would like to 
+
+This year, I would like to learn more about programming and design. The former I feel is already accounted for, since I have stated before that I am participating in the Software Engineering program at the Medina County Career Center. However, I would like to learn more about design, as I feel that with my interest in art, I would be able to improve my talents even more.
+
+---
+# One Goal 
+One goal that I have for this year would be to improve my executive functioning and organizational skills.
